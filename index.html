@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaishnavi Singh | Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Vaishnavi Singh — Computer Science Engineering student specializing in IoT, Cybersecurity, and Blockchain. Explore projects, skills, and achievements." />
+  <meta name="keywords"
+    content="Vaishnavi Singh, portfolio, computer science, IoT, cybersecurity, blockchain, developer" />
+  <meta name="author" content="Vaishnavi Singh" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>VS<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-greeting reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal">Vaishnavi <span class="gradient-text">Singh</span></h1>
+        <p class="hero-title reveal">
+          <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc reveal">
+          Motivated Computer Science student with a strong interest in technology, problem solving, and continuous
+          learning.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="btn btn-primary">
+            <i class="ph ph-folder-open"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="ph ph-envelope"></i> Contact Me
+          </a>
+          <a href="#" class="btn btn-ghost" id="resumeBtn">
+            <i class="ph ph-download-simple"></i> Download Resume
+          </a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Hackathons</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image reveal">
+        <div class="hero-image-wrapper">
+          <img src="profile.jpg" alt="Vaishnavi Singh" />
+          <div class="hero-image-ring"></div>
+          <div class="hero-image-glow"></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag"><i class="ph ph-user"></i> Get to Know Me</p>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-image-wrapper">
+            <div class="about-avatar">
+              <img src="profile.jpg" alt="Vaishnavi Singh" />
+            </div>
+            <div class="about-image-border"></div>
+          </div>
+          <div class="about-float-card about-float-card--1">
+            <i class="ph-fill ph-code"></i>
+            <span>Developer</span>
+          </div>
+          <div class="about-float-card about-float-card--2">
+            <i class="ph-fill ph-shield-check"></i>
+            <span>Cybersecurity</span>
+          </div>
+          <div class="about-float-card about-float-card--3">
+            <i class="ph-fill ph-cpu"></i>
+            <span>IoT</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p>
+            I am <strong>Vaishnavi Singh</strong>, a passionate Computer Science Engineering student at
+            <strong>Prestige Institute of Engineering Management & Research</strong>, pursuing B.Tech with
+            specialization in <em>IoT, Cybersecurity, and Blockchain</em>.
+          </p>
+          <p>
+            I am driven by a deep curiosity for emerging technologies and a strong desire to solve real-world
+            problems through innovation. Whether it's building interactive web applications, exploring IoT
+            ecosystems, or understanding cybersecurity frameworks — I'm always eager to learn and grow.
+          </p>
+          <div class="about-details">
+            <div class="about-detail">
+              <i class="ph ph-map-pin"></i>
+              <span><strong>Location:</strong> Indore, India</span>
+            </div>
+            <div class="about-detail">
+              <i class="ph ph-graduation-cap"></i>
+              <span><strong>College:</strong> PIEMR, Indore</span>
+            </div>
+            <div class="about-detail">
+              <i class="ph ph-translate"></i>
+              <span><strong>Languages:</strong> English, Hindi</span>
+            </div>
+            <div class="about-detail">
+              <i class="ph ph-certificate"></i>
+              <span><strong>Specialization:</strong> IoT, Cybersecurity & Blockchain</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag"><i class="ph ph-lightning"></i> What I Know</p>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-tabs reveal">
+        <button class="skills-tab active" data-tab="technical">Technical Skills</button>
+        <button class="skills-tab" data-tab="soft">Soft Skills</button>
+        <button class="skills-tab" data-tab="additional">Additional</button>
+      </div>
+      <div class="skills-content">
+        <!-- Technical Skills -->
+        <div class="skills-panel active" id="panel-technical">
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-icon"><img src="skill-cpp.png" alt="C/C++" /></div>
+              <h3>C / C++</h3>
+              <p>Basics</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="55"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><img src="skill-python.png" alt="Python" /></div>
+              <h3>Python</h3>
+              <p>Basics</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="50"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><img src="skill-html-css-js.png" alt="HTML CSS JS" /></div>
+              <h3>HTML / CSS / JS</h3>
+              <p>Web Development</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><img src="skill-iot.png" alt="IoT" /></div>
+              <h3>IoT Fundamentals</h3>
+              <p>Internet of Things</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="60"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><img src="skill-cybersecurity.png" alt="Cybersecurity" /></div>
+              <h3>Cybersecurity</h3>
+              <p>Basics</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="55"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Soft Skills -->
+        <div class="skills-panel" id="panel-soft">
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-icon"><i class="ph ph-puzzle-piece"></i></div>
+              <h3>Problem Solving</h3>
+              <p>Analytical thinking</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><i class="ph ph-chats-circle"></i></div>
+              <h3>Communication</h3>
+              <p>Clear & effective</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><i class="ph ph-users-three"></i></div>
+              <h3>Teamwork</h3>
+              <p>Collaborative spirit</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><i class="ph ph-rocket-launch"></i></div>
+              <h3>Quick Learner</h3>
+              <p>Fast adaptation</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-icon"><i class="ph ph-arrows-out-cardinal"></i></div>
+              <h3>Flexibility</h3>
+              <p>Adaptable & versatile</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Additional Skills -->
+        <div class="skills-panel" id="panel-additional">
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-icon"><i class="ph ph-video-camera"></i></div>
+              <h3>Video Editing</h3>
+              <p>Content creation</p>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="65"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag"><i class="ph ph-graduation-cap"></i> My Journey</p>
+        <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot">
+            <i class="ph-fill ph-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge">2024 – Present</div>
+            <h3>B.Tech – Computer Science Engineering</h3>
+            <p class="timeline-institution">
+              <i class="ph ph-buildings"></i>
+              Prestige Institute of Engineering Management & Research
+            </p>
+            <p class="timeline-spec">
+              Specialization: IoT, Cybersecurity including Blockchain
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">IoT</span>
+              <span class="tag">Cybersecurity</span>
+              <span class="tag">Blockchain</span>
+              <span class="tag">CSE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS SECTION ========== -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag"><i class="ph ph-trophy"></i> What I've Accomplished</p>
+        <h2 class="section-title">My <span class="gradient-text">Achievements</span></h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon">
+            <i class="ph-fill ph-medal"></i>
+          </div>
+          <h3>Smart India Hackathon 2025</h3>
+          <p>Participated in one of India's biggest hackathon challenges, showcasing innovation and problem-solving
+            skills on a national platform.</p>
+          <div class="achievement-badge">Hackathon</div>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon achievement-icon--gold">
+            <i class="ph-fill ph-trophy"></i>
+          </div>
+          <h3>TechSprint Hackathon <span class="win-badge">Winner</span></h3>
+          <p>Competed in TechSprint Hackathon and emerged as a winner, demonstrating strong technical and teamwork
+            skills.</p>
+          <div class="achievement-badge">Winner 🏆</div>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon">
+            <i class="ph-fill ph-certificate"></i>
+          </div>
+          <h3>Infosys Springboard Certifications</h3>
+          <p>Successfully completed professional certifications through the Infosys Springboard learning platform.</p>
+          <div class="achievement-badge">Certification</div>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon">
+            <i class="ph-fill ph-cloud"></i>
+          </div>
+          <h3>Google Cloud Study Jam</h3>
+          <p>Completed Google Cloud Study Jam certification, gaining hands-on experience with Google Cloud technologies.
+          </p>
+          <div class="achievement-badge">Cloud</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag"><i class="ph ph-code"></i> What I've Built</p>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card reveal">
+          <div class="project-image">
+            <img src="project-portfolio.png" alt="Student Portfolio Website" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="ph ph-arrow-square-out"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3>Student Portfolio Website</h3>
+            <p>Built using HTML, CSS, and JavaScript to showcase skills, projects, and achievements with a modern
+              responsive design.</p>
+          </div>
+        </div>
+        <div class="project-card glass-card reveal">
+          <div class="project-image">
+            <img src="project-cpp.png" alt="Mini C/C++ Programming Projects" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="ph ph-arrow-square-out"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+            </div>
+            <h3>Mini C/C++ Programming Projects</h3>
+            <p>Basic programming projects demonstrating logic building, data structures, and fundamental coding skills.
+            </p>
+          </div>
+        </div>
+        <div class="project-card glass-card reveal">
+          <div class="project-image">
+            <img src="project-internship.png" alt="AI Based PM Internship System" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="ph ph-arrow-square-out"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">AI</span>
+              <span class="tag">Team Project</span>
+            </div>
+            <h3>AI Based PM Internship System</h3>
+            <p>Team project designed to help automate internship management using AI for streamlined operations and
+              tracking.</p>
+          </div>
+        </div>
+        <div class="project-card glass-card reveal">
+          <div class="project-image">
+            <img src="project-interview.png" alt="AI Based Interview System" />
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="ph ph-arrow-square-out"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">AI</span>
+              <span class="tag">Automation</span>
+            </div>
+            <h3>AI Based Interview System</h3>
+            <p>AI-based system that helps conduct automated interviews and candidate evaluation with intelligent
+              scoring.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag"><i class="ph ph-envelope"></i> Let's Connect</p>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">
+            I'm always open to discussing new opportunities, ideas, or collaborations. Feel free to reach out!
+          </p>
+          <div class="contact-cards">
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon">
+                <i class="ph-fill ph-envelope-simple"></i>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:vaishnavirajput089@gmail.com">vaishnavirajput089@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon">
+                <i class="ph-fill ph-map-pin"></i>
+              </div>
+              <div>
+                <h4>Location</h4>
+                <span>Indore, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <i class="ph ph-paper-plane-tilt"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>VS<span class="logo-bracket"> /&gt;</span>
+          </a>
+          <p>Building the future, one line of code at a time.</p>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+            aria-label="GitHub">
+            <i class="ph ph-github-logo"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+            aria-label="LinkedIn">
+            <i class="ph ph-linkedin-logo"></i>
+          </a>
+          <a href="mailto:vaishnavirajput089@gmail.com" class="social-link" aria-label="Email">
+            <i class="ph ph-envelope-simple"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Vaishnavi Singh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="ph-bold ph-caret-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
